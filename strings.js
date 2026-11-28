@@ -16,4 +16,10 @@ console.log(dateRu)
 
 // Задача4
 text = "Node.js разработчик"
-console.log(text)
+console.log(text.startsWith("Node"))
+console.log(text.endsWith("разработчик"))
+
+// Задача5
+let num = 42
+let formating = String(num).padStart(8, "0")
+console.log(formating)
